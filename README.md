@@ -1,2 +1,1 @@
-# Noticias
-Site de notícias comunitário
+# Atualiza-o-dos-Manos
